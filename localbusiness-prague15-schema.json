@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Your Business Name",
+  "url": "https://example.cz",
+  "telephone": "+420 000 000 000",
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "Prague 15, Czech Republic"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Praha 15 (Hostivař, Horní Měcholupy)"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Praha 15",
+    "addressRegion": "Praha",
+    "addressCountry": "CZ"
+  },
+  "sameAs": [
+    "https://www.firmy.cz/",
+    "https://maps.google.com/"
+  ]
+}
